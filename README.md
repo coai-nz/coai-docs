@@ -35,6 +35,32 @@ The current beta focus is the **Coai Field ↔ Site Console** operating loop.
 This is where workflow loss is immediate, visible, and operationally costly.  
 The build starts there first, then expands upward without blurring authority boundaries or overstating maturity.
 
+## System foundation now in place
+
+Alongside the product-facing beta work, Coai has established a governed Runtime foundation for future AI assistance.
+
+Current foundations include:
+
+- a read-only operational Runtime bridge
+- a candidate-only inference sandbox
+- server-resolved actor and project context
+- project-derived company and tenant scope
+- existing permission-authority integration
+- product-owned source-record authorization boundaries
+- bounded, fail-closed context references
+- explicit separation between AI proposals and product-owned decisions
+
+These foundations do not enable autonomous execution or unrestricted production model access.
+
+No concrete product record class is connected through this production Runtime path yet.
+
+They exist to ensure that intelligence enters Coai through defined authority, review, and product-owned decision paths.
+
+## Documentation
+
+- [Public build status and AI authority boundary](PUBLIC_BUILD.md)
+- [Product and system roadmap](ROADMAP.md)
+
 ## Public build boundary
 
 This repository is the public documentation and architecture-facing layer for Coai.

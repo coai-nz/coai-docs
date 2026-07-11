@@ -18,6 +18,28 @@ Focus in this phase includes:
 - stronger communication and record structure
 - practical workflow closure under real site conditions
 
+### Runtime governance foundation
+
+In parallel with the product-facing beta loop, Coai is establishing the system boundaries required for governed AI assistance.
+
+Foundation work now includes:
+
+- read-only Runtime observability
+- candidate-only inference and evaluation
+- deterministic safety and regression checks
+- server-owned identity and project context
+- project-derived company and tenant scope
+- existing permission-authority integration
+- product-owned source-record authorization boundary and injection seam
+- bounded and fail-closed context references
+- separation between AI candidates and product-owned decisions
+
+Production model invocation remains disabled while policy, sensitivity, minimization, audit, provider, and product-integration gates are developed separately.
+
+This foundation is not a replacement for the Field ↔ Site Console product loop.
+
+It exists to ensure that future intelligence strengthens that loop without taking ownership of project truth or human authority.
+
 ## Next expansion layers
 
 ### Main OS
